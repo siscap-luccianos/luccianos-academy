@@ -4241,6 +4241,7 @@ table.data-table tbody tr:hover{
    (ver galeriaProductos.js), nombra a qué sección de la lección
    corresponde la captura activa. */
 .leccion-carrusel-caption{
+    white-space:pre-line;
     margin-top:8px;
     text-align:center;
     font-size:13px;
@@ -4249,6 +4250,7 @@ table.data-table tbody tr:hover{
 }
 
 .carrusel-lightbox-caption{
+    white-space:pre-line;
     position:absolute;
     bottom:20px;
     left:50%;
